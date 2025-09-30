@@ -1,0 +1,17 @@
+pycache/
+
+.pytest_cache/
+
+.venv/
+
+.env
+
+.DS_Store
+
+data/*.csv
+
+data/*.pkl
+
+.idea/
+
+.vscode/
